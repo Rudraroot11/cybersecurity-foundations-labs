@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/Status-In_Progress-98F5D5?style=for-the-badge">
 </p>
 
-<p>Developed and maintained by Milan Khandelwal | RudraRoot</p>
+<p>Developed and maintained by Milan Khandelwal | RudraRoot11</p>
 
 </div>
 
